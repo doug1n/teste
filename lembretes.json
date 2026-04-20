@@ -1,0 +1,19 @@
+{
+  "lembretes": [
+    {
+      "titulo": "Reunião com equipe",
+      "descricao": "Discutir andamento do projeto",
+      "data_hora": "2026-04-21T10:00:00"
+    },
+    {
+      "titulo": "Consulta médica",
+      "descricao": "Check-up anual",
+      "data_hora": "2026-04-22T15:30:00"
+    },
+    {
+      "titulo": "Pagar contas",
+      "descricao": "Luz e internet",
+      "data_hora": "2026-04-25T18:00:00"
+    }
+  ]
+}
